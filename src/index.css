@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Noto+Serif:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Manrope", sans-serif;
+
+  --color-primary-gold: #C5A059;
+  --color-bg-cream: #fbf9f8;
+  --color-charcoal: #1b1c1c;
+  --color-charcoal-muted: #4e4639;
+  --color-border-light: #e4e2e2;
+
+  --spacing-section: 120px;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-cream text-charcoal font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.shadow-premium {
+  shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.1);
+}
+
+.hover-lift {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+}
